@@ -743,7 +743,7 @@ public class MainConfig {
                     .key("enabled").migrateOldAbsoluteKey("mainlobby", "enabled").defValue(false)
                     .key("location").migrateOldAbsoluteKey("mainlobby", "location").defValue("")
                     .key("world").migrateOldAbsoluteKey("mainlobby", "world").defValue("")
-                    .key("date-format").migrateOldAbsoluteKey("sidebar", "date-format").preventOldKeyRemove().defValue("YY/mm/dd")
+                    .key("date-format").migrateOldAbsoluteKey("sidebar", "date-format").preventOldKeyRemove().defValue("MM/dd/yy")
                     .section("sidebar")
                         .key("enabled").migrateOldAbsoluteKey("sidebar", "main-lobby", "enabled").defValue(false)
                         .key("title").migrateOldAbsoluteKey("sidebar", "main-lobby", "title").defValue("<yellow><bold>BED WARS")
