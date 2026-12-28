@@ -290,6 +290,7 @@ public class TeamCommand extends BaseAdminSubCommand {
                                 sender.sendMessage(
                                         Message.of(LangKeys.ADMIN_ARENA_EDIT_ERRORS_TEAM_SPAWN_ON_THE_SAME_BLOCK).defaultPrefix()
                                 );
+                                return;
                             }
                             team.getTeamSpawns().add(loc);
                             sender.sendMessage(
@@ -345,7 +346,7 @@ public class TeamCommand extends BaseAdminSubCommand {
                             team.getTeamSpawns().remove(loc2);
                             sender.sendMessage(
                                     Message
-                                            .of(LangKeys.ADMIN_ARENA_EDIT_SUCCESS_TEAM_SPAWN_ADDED)
+                                            .of(LangKeys.ADMIN_ARENA_EDIT_SUCCESS_TEAM_SPAWN_REMOVED)
                                             .defaultPrefix()
                                             .placeholderRaw("team", team.getName())
                                             .placeholder("x", loc2.getX(), 2)
